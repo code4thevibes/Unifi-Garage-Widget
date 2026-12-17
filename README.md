@@ -32,15 +32,15 @@ System requirements:
 Setup (on the phone):
 1. Install the APK and open UniFi Garage.
 2. On the setup screen, enter:
-     a. Site Manager API key: the key created at unifi.ui.com.
-     b. UDM Pro Console ID: the id value for your UDM Pro from the /v1/hosts response. It
+   a. Site Manager API key: the key created at unifi.ui.com.
+   b. UDM Pro Console ID: the id value for your UDM Pro from the /v1/hosts response. It
         includes a colon and trailing digits, so copy the whole value.
-     c. Relay name: the name of the USL-Relay in Protect (default Garage Door).
-     d. Sensor name: the name of the All-in-One Sensor in Protect (default Garage Door
-        Sensor).
-3. Tap Save. The main screen opens.
-4. Tap Allow unrestricted battery and choose Allow or Unrestricted for the app. This stops Samsung's battery management from blocking background checks.
-5. Long-press the home screen, open the widget picker, and add UniFi Garage (3×1).
+   c. Relay name: the name of the USL-Relay in Protect (default Garage Door).
+   d. Sensor name: the name of the All-in-One Sensor in Protect (default Garage Door
+        Sensor). 
+4. Tap Save. The main screen opens.
+5. Tap Allow unrestricted battery and choose Allow or Unrestricted for the app. This stops Samsung's battery management from blocking background checks.
+6. Long-press the home screen, open the widget picker, and add UniFi Garage (3×1).
 
 To find the console ID, run this with your Site Manager key and copy the id for the UDM Pro:
 
